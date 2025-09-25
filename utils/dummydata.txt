@@ -1,0 +1,11 @@
+{
+    "name":"devendra",
+    "opusername":"harendraseervi",
+    "email":"devendraawasthi20061@gmail.com",
+    "password":"ayush54321",
+    "cf":"devendracf",   
+    "cc":"devendracc",
+    "sp":"devendrasp",
+    "at":"devendraat",
+    "hr":"devendrahr"
+}
